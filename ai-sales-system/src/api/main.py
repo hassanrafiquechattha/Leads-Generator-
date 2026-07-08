@@ -5,10 +5,14 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 
-from .config.settings import settings
-from .utils.database import init_db, engine
-from .models.database import Base
-from .routes import (
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from src.config.settings import settings
+from src.utils.database import engine
+from src.models.database import Base
+from src.routes import (
     contacts,
     appointments,
     interactions,

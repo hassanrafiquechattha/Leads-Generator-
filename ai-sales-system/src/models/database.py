@@ -101,8 +101,8 @@ class Interaction(Base):
     call_recording_url = Column(String(500))
     transcription = Column(Text)
     
-    # Metadata
-    metadata = Column(JSON)
+    # Additional data
+    extra_data = Column(JSON)
     
     # Timestamps
     created_at = Column(DateTime, default=datetime.utcnow)
