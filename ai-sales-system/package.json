@@ -1,0 +1,71 @@
+{
+  "name": "ai-sales-system",
+  "version": "1.0.0",
+  "description": "AI-powered sales and operations automation system",
+  "main": "src/api/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/api/server.js",
+    "dev": "nodemon src/api/server.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "worker": "node src/workflows/worker.js",
+    "dashboard": "node src/dashboard/server.js"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "crm",
+    "sales",
+    "lead-management",
+    "appointment-booking",
+    "voice-ai",
+    "chatbot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "redis": "^4.6.11",
+    "bull": "^4.12.0",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "axios": "^1.6.2",
+    "openai": "^4.20.1",
+    "@anthropic-ai/sdk": "^0.9.1",
+    "twilio": "^4.19.0",
+    "@vapi-ai/sdk": "^1.0.0",
+    "@hubspot/api-client": "^10.0.0",
+    "googleapis": "^128.0.0",
+    "calendly-api-client": "^1.0.2",
+    "@sendgrid/mail": "^7.7.0",
+    "winston": "^3.11.0",
+    "joi": "^17.11.0",
+    "uuid": "^9.0.1",
+    "date-fns": "^3.0.6",
+    "node-cron": "^3.0.3",
+    "socket.io": "^4.7.2",
+    "multer": "^1.4.5-lts.1",
+    "compression": "^1.7.4",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "handlebars": "^4.7.8",
+    "stripe": "^14.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "eslint": "^8.55.0",
+    "@types/node": "^20.10.5",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
