@@ -5,8 +5,8 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, Session
 from contextlib import contextmanager
 
-from .database import Base
-from ..config.settings import settings
+from src.models.database import Base
+from src.config.settings import settings
 
 
 # Create database engine
